@@ -3,76 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Artur · Bartender em Maceió</title>
-<meta name="description" content="Artur, bartender para eventos e casamentos em Maceió. Drinks feitos na hora, bar montado e atendimento do começo ao fim da festa.">
-<meta property="og:title" content="Artur · Bartender em Maceió">
-<meta property="og:description" content="Transformando ingredientes em experiências. Eventos e casamentos em Maceió.">
+<title>Alcquimia Bar · Artur, bartender em Maceió</title>
+<meta name="description" content="Alcquimia Bar, do bartender Artur: drinks feitos na hora para casamentos, aniversários, noivados, confraternizações, formaturas e eventos particulares em Maceió, com o bar montado e o balcão cuidado do começo ao fim da festa.">
+<meta property="og:title" content="Alcquimia Bar · Artur, bartender em Maceió">
+<meta property="og:description" content="Transformando ingredientes em experiências. Casamentos, aniversários, noivados, confraternizações, formaturas e eventos particulares em Maceió.">
 <meta property="og:image" content="img/drink-bandeja.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121014'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' text-anchor='middle' fill='%23c9a35c'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300..600;1,300..600&family=Manrope:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="carregando">
 
-<header class="topo">
-  <a class="marca" href="#inicio">Artur<span class="ponto"></span></a>
+<!-- cortina de abertura: o nome da marca, como na logo -->
+<div class="cortina" id="cortina">
+  <span class="cortina-nome">Alcquimia</span>
+  <span class="filete"><i></i>Bar<i></i></span>
+</div>
+
+<!-- fundo que muda por seção: quase-preto com o roxo da luz das fotos -->
+<div class="fundo" aria-hidden="true">
+  <div class="fundo-cam" data-f="f0"></div><div class="fundo-cam" data-f="f1"></div>
+  <div class="fundo-cam" data-f="f2"></div><div class="fundo-cam" data-f="f3"></div>
+</div>
+<div class="grao" aria-hidden="true"></div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio">Alcquimia <span>Bar</span></a>
   <nav>
     <a href="#drinks">Drinks</a>
     <a href="#sobre">Sobre</a>
     <a href="#eventos">Eventos</a>
-    <a class="botao botao-pequeno" href="https://w.app/azr9fo" target="_blank" rel="noopener">Pedir orçamento</a>
+    <a href="#degustacao">Degustação</a>
+    <a class="botao botao-pequeno" href="https://wa.me/5582988714984?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir orçamento</a>
   </nav>
 </header>
 
 <main>
-  <section class="hero" id="inicio">
+  <section class="hero" id="inicio" data-fundo="f0">
+    <figure class="hero-foto">
+      <img src="img/artur-hero.jpg" alt="Artur sorrindo enquanto bate um drink na coqueteleira" width="1800" height="2707" fetchpriority="high">
+    </figure>
     <div class="hero-texto">
-      <p class="sobretitulo">Bartender · Maceió</p>
-      <h1>Transformando ingredientes em experiências</h1>
-      <p class="lead">Drinks feitos na hora para casamentos e eventos, com o bar montado e o balcão cuidado do começo ao fim da festa.</p>
+      <p class="sobretitulo">Coquetéis · Experiências · Alquimia</p>
+      <h1 class="morfo">Transformando ingredientes <em>em experiências</em><span class="estrela" aria-hidden="true">✦</span></h1>
+      <p class="lead">Drinks feitos na hora pelo Artur para casamentos e eventos em Maceió, com o bar montado e o balcão cuidado do começo ao fim da festa.</p>
       <div class="acoes">
-        <a class="botao" href="https://w.app/azr9fo" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
-        <a class="link" href="https://www.instagram.com/artur.bartender/" target="_blank" rel="noopener">@artur.bartender</a>
+        <a class="botao" href="https://wa.me/5582988714984?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+        <a class="botao-linha" href="#drinks">Ver os drinks</a>
       </div>
     </div>
-    <figure class="hero-foto">
-      <img src="img/hero.jpg" alt="Drink em camadas, vinho em cima e laranja embaixo, com morango na borda do copo" width="1022" height="1538" fetchpriority="high">
-      <span class="camada" aria-hidden="true"></span>
-    </figure>
+    <ul class="fatos">
+      <li><b>Casamentos</b><span>e noivados</span></li>
+      <li><b>Aniversários</b><span>e formaturas</span></li>
+      <li><b>Eventos</b><span>particulares e confraternizações</span></li>
+    </ul>
   </section>
 
-  <section class="drinks" id="drinks">
-    <div class="titulo-secao">
-      <span class="camada camada-curta" aria-hidden="true"></span>
-      <h2>Drinks</h2>
-      <p>Alguns dos drinks servidos nos últimos eventos</p>
+  <section class="drinks" id="drinks" data-fundo="f1">
+    <div class="cabeca">
+      <span class="filete"><i></i>Do balcão<i></i></span>
+      <h2 class="morfo">Os <em>drinks</em></h2>
+      <p>Alguns dos drinks e da bancada dos últimos eventos</p>
     </div>
-    <div class="galeria">
-      <button class="g g1" data-src="img/drink-bandeja.jpg"><img src="img/drink-bandeja.jpg" alt="Drink em degradê ao lado de garrafas, na bandeja" loading="lazy"></button>
-      <button class="g g2" data-src="img/drink-fumaca.jpg"><img src="img/drink-fumaca.jpg" alt="Drink com fumaça e morango" loading="lazy"></button>
-      <button class="g g3" data-src="img/drink-servindo.jpg"><img src="img/drink-servindo.jpg" alt="Drink sendo servido com colher bailarina" loading="lazy"></button>
-      <button class="g g4" data-src="img/drink-close.jpg"><img src="img/drink-close.jpg" alt="Close de drink com gelo e fumaça" loading="lazy"></button>
-      <button class="g g5" data-src="img/drink-vodkas.jpg"><img src="img/drink-vodkas.jpg" alt="Drinks prontos em frente às garrafas" loading="lazy"></button>
-      <button class="g g6" data-src="img/drink-morango.jpg"><img src="img/drink-morango.jpg" alt="Drink com morango e folha em forma de coração" loading="lazy"></button>
+    <div class="mosaico">
+      <figure class="peca alto"><img src="img/m-degrade.jpg" alt="Drink em degradê sendo servido com morango na borda" loading="lazy"></figure>
+      <figure class="peca grande"><img src="img/m-bancada.jpg" alt="Bancada com bandeja de drinks, garrafas e fumaça" loading="lazy"></figure>
+      <figure class="peca alto"><img src="img/m-morango.jpg" alt="Drink com fumaça, morango e folha em forma de coração" loading="lazy"></figure>
+      <figure class="peca largo"><img src="img/m-balcao.jpg" alt="Drinks prontos no balcão com limão e gelo" loading="lazy"></figure>
+      <figure class="peca"><img src="img/m-gin.jpg" alt="Artur finalizando um drink com limão" loading="lazy"></figure>
+      <figure class="peca"><img src="img/m-limao.jpg" alt="Copo com limão e hortelã na bancada" loading="lazy"></figure>
+      <figure class="peca alto"><img src="img/m-bandeja.jpg" alt="Drink em degradê ao lado das garrafas" loading="lazy"></figure>
+      <figure class="peca largo"><img src="img/m-fumaca.jpg" alt="Drink com fumaça entre copos de frutas" loading="lazy"></figure>
+      <figure class="peca alto"><img src="img/m-xaropes.jpg" alt="Garrafas de xarope e limões no balcão" loading="lazy"></figure>
+      <figure class="peca"><img src="img/m-gelo.jpg" alt="Bandeja de drinks com gelo seco" loading="lazy"></figure>
+      <figure class="peca"><img src="img/m-cardapio.jpg" alt="Cardápio de drinks ao lado das garrafas" loading="lazy"></figure>
     </div>
   </section>
 
-  <section class="sobre" id="sobre">
-    <figure class="sobre-foto">
-      <img src="img/artur-shaker.jpg" alt="Artur sorrindo enquanto bate um drink na coqueteleira" loading="lazy">
-    </figure>
+  <section class="sobre" id="sobre" data-fundo="f2">
+    <article class="rotulo">
+      <div class="rotulo-borda">
+        <p class="rotulo-topo">Bartender de eventos</p>
+        <figure class="rotulo-foto"><img src="img/artur-shaker.jpg" alt="Artur sorrindo enquanto bate um drink na coqueteleira" loading="lazy"></figure>
+        <h2 class="rotulo-nome">Artur</h2>
+        <span class="filete"><i></i>Maceió · AL<i></i></span>
+      </div>
+    </article>
     <div class="sobre-texto">
-      <h2>Artur</h2>
-      <p>Bartender em Maceió, trabalha em casamentos e eventos montando o bar, preparando cada drink na hora e cuidando do balcão a noite inteira.</p>
+      <h2 class="morfo">Quem faz <em>o drink</em></h2>
+      <p>Artur é o bartender por trás do Alcquimia Bar. Ele trabalha em casamentos e eventos em Maceió, montando o bar, preparando cada drink na hora e cuidando do balcão a noite inteira.</p>
       <p>Da fruta cortada ao copo decorado, tudo é pensado para que o drink também faça parte da festa.</p>
     </div>
   </section>
 
-  <section class="eventos" id="eventos">
-    <div class="titulo-secao">
-      <span class="camada camada-curta" aria-hidden="true"></span>
-      <h2>Eventos</h2>
+  <section class="eventos" id="eventos" data-fundo="f3">
+    <div class="cabeca">
+      <span class="filete"><i></i>Onde atende<i></i></span>
+      <h2 class="morfo">Onde ele <em>monta o bar</em></h2>
     </div>
     <div class="eventos-grade">
       <article class="evento">
@@ -83,43 +113,37 @@
       <article class="evento">
         <img src="img/evento.jpg" alt="Convidados no balcão durante um evento" loading="lazy">
         <h3>Eventos</h3>
-        <p>Aniversários, confraternizações e festas, com atendimento no balcão do começo ao fim</p>
+        <p>Aniversários, noivados, formaturas, confraternizações e eventos particulares, com atendimento no balcão do começo ao fim</p>
       </article>
     </div>
-    <figure class="faixa">
-      <img src="img/bar-frutas.jpg" alt="Frutas e garrafas sobre o balcão" loading="lazy">
-    </figure>
   </section>
 
-  <section class="contato" id="contato">
-    <span class="camada camada-curta" aria-hidden="true"></span>
-    <h2>Vamos montar o bar da sua festa</h2>
+  <section class="degustacao" id="degustacao" data-fundo="f2">
+    <div class="degustacao-caixa">
+      <span class="filete"><i></i>Degustação<i></i></span>
+      <h2 class="morfo">Agende sua <em>degustação</em></h2>
+      <p>Conheça o Alcquimia Bar de perto: prove os drinks, conte como você imagina a sua festa e monte o cardápio junto com o Artur, bartender especializado nos seus melhores drinks.</p>
+      <a class="botao" href="https://wa.me/5582988714984?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20degusta%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar degustação no WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" data-fundo="f0">
+    <span class="filete"><i></i>Orçamento<i></i></span>
+    <h2 class="morfo">Vamos montar <em>o bar da sua festa</em></h2>
     <p>Conte a data, o local e quantos convidados. O orçamento sai pelo WhatsApp.</p>
     <div class="acoes acoes-centro">
-      <a class="botao" href="https://w.app/azr9fo" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
-      <a class="link" href="https://www.instagram.com/artur.bartender/" target="_blank" rel="noopener">Instagram</a>
+      <a class="botao" href="https://wa.me/5582988714984?text=Ol%C3%A1%2C%20Artur!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20evento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <a class="botao-linha" href="https://www.instagram.com/artur.bartender/" target="_blank" rel="noopener">@artur.bartender</a>
     </div>
-    <p class="local">Maceió · AL</p>
   </section>
 </main>
 
 <footer class="rodape">
-  <span>Artur · Bartender</span>
-  <span>Fotos: <a href="https://www.instagram.com/_avila.jf/" target="_blank" rel="noopener">@_avila.jf</a></span>
+  <span>Alcquimia Bar · Artur, bartender · Maceió, AL</span>
+  <span>Fotos <a href="https://www.instagram.com/_avila.jf/" target="_blank" rel="noopener">@_avila.jf</a></span>
 </footer>
 
-<dialog class="visor" id="visor">
-  <img alt="">
-  <button class="fechar" aria-label="Fechar">Fechar</button>
-</dialog>
-
-<script>
-const visor = document.getElementById("visor");
-const vimg = visor.querySelector("img");
-document.querySelectorAll(".g").forEach(b => b.addEventListener("click", () => {
-  vimg.src = b.dataset.src; vimg.alt = b.querySelector("img").alt; visor.showModal();
-}));
-visor.addEventListener("click", () => visor.close());
-</script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js" defer></script>
 </body>
 </html>
